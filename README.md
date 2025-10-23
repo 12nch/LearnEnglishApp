@@ -31,22 +31,6 @@ Aplikasi ini dilengkapi dengan fitur kuis serta audio pronunciation agar penggun
 | **Audio** | Android MediaPlayer API |
 | **IDE** | Android Studio |
 
----
-
-## 📂 Struktur Proyek
-LearnEnglishApp/
-├── app/
-│ ├── src/
-│ │ ├── main/
-│ │ │ ├── java/... (kode utama aplikasi)
-│ │ │ ├── res/layout/... (file layout XML)
-│ │ │ ├── res/raw/... (file audio pronunciation)
-│ │ │ └── AndroidManifest.xml
-│ ├── build.gradle
-├── build.gradle
-├── settings.gradle
-├── README.md
-└── .gitignore
 
 ## 🧭 Cara Menjalankan Proyek
 
