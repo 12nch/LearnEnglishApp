@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Gambar -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_main"
+        android:contentDescription="Background"
+        android:alpha="1.0" />
+
+    <!-- Overlay semi-transparan agar teks lebih terbaca -->
+
+    <!-- Konten -->
+    <LinearLayout
+        android:id="@+id/contentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Judul -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="36dp"
+            android:gravity="center"
+            android:text="Belajar Bahasa Inggris"
+            android:textColor="#1A237E"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- Tombol Materi -->
+        <Button
+            android:id="@+id/btnMateri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📘 Materi"
+            android:textSize="18sp"
+            android:textColor="#000000"
+            android:backgroundTint="#FFEB3B"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Tombol Kuis -->
+        <Button
+            android:id="@+id/btnKuis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📝 Kuis"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2196F3"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Switch Background Music -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🎵 BGM"
+                android:textSize="16sp"
+                android:textColor="#1A237E"
+                android:layout_marginEnd="12dp" />
+
+            <Switch
+                android:id="@+id/switchBgm"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:thumbTint="#66BB6A"
+                android:trackTint="#A5D6A7" />
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
